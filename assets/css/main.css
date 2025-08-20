@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+.container {
+  width: 90%;
+  margin: 30px auto;
+}
+
+img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+.imgBox {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: repeat(4, 150px);
+  grid-template-areas:
+    "imageOne imageOne imageTwo imageTwo"
+    "imageThree imageFour imageFour imageFive "
+    "imageSix imageSeven imageEight imageNine"
+    "imageTen imageEleven imageTwelve imageTwelve ";
+  /* gap: 10px; */
+}
+
+.imgBox img:nth-child(1) {
+  grid-area: imageOne;
+}
+
+.imgBox img:nth-child(2) {
+  grid-area: imageTwo;
+}
+
+.imgBox img:nth-child(3) {
+  grid-area: imageThree;
+}
+
+.imgBox img:nth-child(4) {
+  grid-area: imageFour;
+}
+video .imgBox img:nth-child(5) {
+  grid-area: imageFive;
+}
+
+.imgBox img:nth-child(6) {
+  grid-area: imageSix;
+}
+
+.imgBox img:nth-child(7) {
+  grid-area: imageSeven;
+}
+
+.imgBox img:nth-child(8) {
+  grid-area: imageEight;
+}
+
+.imgBox img:nth-child(9) {
+  grid-area: imageNine;
+}
+
+.imgBox img:nth-child(10) {
+  grid-area: imageTen;
+}
+.imgBox img:nth-child(11) {
+  grid-area: imageEleven;
+}
+.imgBox img:nth-child(12) {
+  grid-area: imageTwelve;
+}
